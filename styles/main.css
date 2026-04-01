@@ -1,0 +1,51 @@
+#add-item {
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-block: 44px 40px;
+
+    & input {
+        width: 452px;
+        padding: 11px 18px;
+    }
+
+    & button {
+        width: 160px;
+        padding: 11px 18px;
+    }
+}
+
+#items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+
+    & li {
+        width: 100%;
+        border: 1px solid black;
+        padding: 8px 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        
+        & span {
+            width: 532px
+        }
+
+        & input, & button {
+            width: 16px;
+        }
+
+        & button {
+            border: none;
+            display: flex;
+            justify-content: center;
+        }
+    }
+}
